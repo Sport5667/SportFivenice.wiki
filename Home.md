@@ -1,0 +1,1 @@
+Witajcie na stronie przeznaczonej na tematy piłkarskie:)[https://st2.depositphotos.com/1837549/8270/i/450/depositphotos_82704466-stock-photo-cristiano-ronaldo-of-real-madrid.jpg](https://st2.depositphotos.com/1837549/8270/i/450/depositphotos_82704466-stock-photo-cristiano-ronaldo-of-real-madrid.jpg)
